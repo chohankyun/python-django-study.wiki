@@ -20,7 +20,7 @@ Perl의 '하나 이상의 해결법이 존재한다' 와는 정반대로 '가장
 Beautiful is better than ugly (아름다운 것이 추한 것보다 낫다)  
 Explicit is better than implicit (명시적인 것이 암시적인 것보다 낫다)  
 Simple is better than complex (단순한 것이 복잡한 것보다 낫다)  
-Complex is better than complicated()복잡한 것이   
+Complex is better than complicated (내부적으로 복잡한 것이  외부적으로 복잡한 것보다 낫다) 
 Readability counts  
 etc..  
 
