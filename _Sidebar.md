@@ -1,2 +1,2 @@
 1.python
-2.python
+2.pythonhttps://github.com/chohhttps://github.com/chohankyun/klbn_python_study/wiki/_Sidebar/_edit#ankyun/klbn_python_study/wiki/_Sidebar/_edit#https://github.com/chohankyun/klbn_python_study/wiki/_Sidebar/_edit#
