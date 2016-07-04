@@ -1,2 +1,2 @@
-* python
-* python
+* 1. python
+* 2. python
