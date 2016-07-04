@@ -1,1 +1,0 @@
-https://github.com/chohankyun/klbn_python_study/wiki/_Sidebar/_edit#
