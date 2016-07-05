@@ -18,8 +18,8 @@
 -- license 나가기 q   
 ###5.print('hello world!')  
 ###6.변수 출력  
-var='hello world!'  
-print(var)   
+str = 'hello world!'  
+print(str)   
 
 ###7.주석  
 대소문자 구별   
