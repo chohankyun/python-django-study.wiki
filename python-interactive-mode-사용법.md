@@ -4,15 +4,15 @@
 ###4.interactive mode(대화형 모드) : python    
 가.버전, 비트, 컴파일 환경  
 나.help, copyright, credits, license  
--- help()     
--- help utility    
+-- help(객체)     
+-- help()
 -- help> 진입  
 -- help> print   
 -- print 함수 설명  
 -- 또는  
 -- >>help(print)  
 -- print 함수 설명  
--- help 나가기  Ctrl+c  
+-- help 나가기 quit 또는 Ctrl+c  
 -- copyright() 또는 copyright  python 소유건 관련 정보    
 -- license() 파이썬 및 파이썬에서 사용한 각종 모듈들의 라이센스 정보    
 -- license 나가기 q   
