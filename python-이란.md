@@ -31,7 +31,7 @@ python 3 로 이동하는 추세
  
 ###6.코딩 규칙  
 PEP 8 -- Style Guide for Python Code  
-PEP 8 : https://www.python.org/dev/peps/pep-0008/  
+https://www.python.org/dev/peps/pep-0008/  
 
 ###7.python 엔진  
 C파이썬(CPython) : C로 작성된 인터프리터(대부분은 CPython).  
