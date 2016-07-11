@@ -12,3 +12,5 @@
   
   1> IDLE > File > Open  
   2> 새창(prompt 없음) > Run > Run Module  : IDLE 창에서 실행  
+
+아직 어떤 작업에 유용한지 모르겠슴...  
