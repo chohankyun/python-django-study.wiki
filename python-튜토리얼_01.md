@@ -180,9 +180,36 @@ tty 를 사용해서 명령을 입력하고 내용을 읽을때 사용되는 인
     >>> 5 * 3 + 2  # result * divisor + remainder
     17
 
+거듭제곱 연산은 "**" 으로 처리된다.  
+
+    >>> 5 ** 2  # 5 squared
+    25
+    >>> 2 ** 7  # 2 to the power of 7
+    128
+
+"=" 은 대입 연산자로 사용 된다.  
+
+    >>> width = 20
+    >>> height = 5 * 9
+    >>> width * height
+    900
+
+할당되지 않은  변수는 에러를 발생 시킨다.  
+
+    >>> n  # try to access an undefined variable
+    Traceback (most recent call last):
+      File "<stdin>", line 1, in <module>
+    NameError: name 'n' is not defined
+
+부동소수점 연산을 지원하고, 정수 타입과 부동소수점타입을 같이 계산하면   
+부동소수점 타입의 결과가 나온다.  
+
+    >>> 3 * 3.75 / 1.5
+    7.5 
+    >>> 7.0 / 2
+    3.5
 
 
- 
 
 
 
