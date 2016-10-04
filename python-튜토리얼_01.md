@@ -221,7 +221,7 @@ tty 를 사용해서 명령을 입력하고 내용을 읽을때 사용되는 인
     >>> round(_, 2)
     113.06
 
-파이써은 int, float 외에 Decimal, Fraction 을 지원하며, complex numbers(복소수) 를 지원한다.  
+파이써은 int, float 외에 Decimal, Fraction(분수) 을 지원하며, complex numbers(복소수) 를 지원한다.  
 
 
 
