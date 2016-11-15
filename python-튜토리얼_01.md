@@ -223,7 +223,23 @@ tty 를 사용해서 명령을 입력하고 내용을 읽을때 사용되는 인
 
 파이써은 int, float 외에 Decimal(십진법), Fraction(분수) 을 지원하며, complex numbers(복소수) 를 지원한다.  
 
+####3.1.2.문자열 자료(Strings)   
+파이썬은 숫자형 자료 뿐만 아니라, 여러가지 방법으로 표현이 가능한 문자열을 처리 할 수 있다.  
+문자열은 작은 따옴표('...') 또는 큰 따옴표("...") 로 쌓여 있으면 둘은 같은 결과의 문자열을 나타낸다.  
+역슬래쉬(\)를 사용해서 작은 따옴표 또는 큰 따옴표를 문자열 안에서 사용 할 수 있다.  
 
+    >>> 'spam eggs'  # single quotes
+    'spam eggs'
+    >>> 'doesn\'t'  # use \' to escape the single quote...
+    "doesn't"
+    >>> "doesn't"  # ...or use double quotes instead
+    "doesn't"
+    >>> '"Yes," he said.'
+    '"Yes," he said.'
+    >>> "\"Yes,\" he said."
+    '"Yes," he said.'
+    >>> '"Isn\'t," she said.'
+    '"Isn\'t," she said.'
 
 
 
